@@ -1,99 +1,126 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fr">
   <head>
     <meta charset="UTF-8" />
-    <title>Mini projet Git</title>
 
-    <!-- Lien vers le CSS -->
+    <title>LABO – Git AutoApprentissage (évaluation notée)</title>
+
     <link rel="stylesheet" href="css/style.css" />
   </head>
+
   <body>
     <header>
-      <h1>Mini projet : Découvrir Git</h1>
+      <h1>LABO – Git AutoApprentissage</h1>
+
       <p class="subtitle">
-        Un petit projet avec trois fichiers (HTML, CSS, JS) pour comprendre les
-        bases de Git.
+        Découverte guidée de Git par exploration, manipulation et versionnement
+        réel d’un mini-projet web.
       </p>
+
+      <nav class="main-nav">
+        <a href="index.html" aria-current="page">Accueil</a>
+        <a href="pages/introduction.html">Introduction</a>
+        <a href="pages/recherche.html">Recherche</a>
+        <a href="pages/tp-pratique.html">TP pratique</a>
+      </nav>
     </header>
 
     <main>
-      <!-- SECTION 1 : Présentation -->
       <section>
-        <h2>1. Objectif du projet</h2>
-        <p>Ce projet sert d’exemple minimal pour apprendre à utiliser Git :</p>
-        <ul>
-          <li>voir l’état des fichiers avec <code>git status</code></li>
-          <li>préparer les changements avec <code>git add</code></li>
-          <li>créer des versions avec <code>git commit</code></li>
-        </ul>
+        <h2>Présentation de l'étudiant</h2>
         <p>
-          Le but est de faire plusieurs petits changements dans ce projet et de
-          les enregistrer dans l’historique avec des commits.
+          Ne complétez pas cette section pour le moment. Une étape du TP
+          pratique vous demandera explicitement de remplacer ces informations.
+        </p>
+        <p><strong>Nom :</strong> <em>NOM À REMPLACER</em></p>
+        <p><strong>Prénom :</strong> <em>PRÉNOM À REMPLACER</em></p>
+        <p><strong>Groupe :</strong> <em>GROUPE À REMPLACER</em></p>
+      </section>
+
+      <section>
+        <h2>Présentation du laboratoire</h2>
+
+        <p>
+          Ce laboratoire a pour objectif de vous faire découvrir les bases de
+          <strong>Git</strong>, un outil essentiel en développement logiciel
+          permettant de suivre les modifications d’un projet et d’enregistrer
+          différentes versions d’un même code
+        </p>
+
+        <p>
+          Vous allez travailler sur un mini-projet simple. À travers ce projet,
+          vous apprendrez à utiliser les commandes Git fondamentales et à
+          observer leur effet directement sur votre projet.
         </p>
       </section>
 
-      <!-- SECTION 2 : Exercice interactif sur les commandes -->
-      <section id="git-commands-section">
-        <h2>2. Exercice : Comprendre les commandes Git</h2>
+      <section>
+        <h2>Structure du laboratoire</h2>
 
-        <p>
-          Avant de cliquer sur les boutons, essayez d’expliquer vous-même à quoi
-          sert chaque commande. Ensuite, appuyez sur
-          <strong>« Afficher le rôle »</strong> pour vérifier.
-        </p>
+        <p>Le laboratoire est organisé en trois parties principales :</p>
 
-        <ul class="git-commands-list">
-          <li class="git-command">
-            <code>git init</code>
-            <p class="git-role" data-command="init" hidden></p>
-            <button class="show-role" data-command="init">
-              Afficher le rôle
-            </button>
+        <ul>
+          <li>
+            <strong>Introduction</strong><br />
+            Comprendre les objectifs du laboratoire et la démarche
+            d’apprentissage.
           </li>
 
-          <li class="git-command">
-            <code>git status</code>
-            <p class="git-role" data-command="status" hidden></p>
-            <button class="show-role" data-command="status">
-              Afficher le rôle
-            </button>
+          <li>
+            <strong>Recherche théorique</strong><br />
+            Installer Git et répondre aux questions dans le fichier
+            <code>recherche-git.md</code>.
           </li>
 
-          <li class="git-command">
-            <code>git add &lt;fichier&gt;</code>
-            <p class="git-role" data-command="add" hidden></p>
-            <button class="show-role" data-command="add">
-              Afficher le rôle
-            </button>
-          </li>
-
-          <li class="git-command">
-            <code>git commit -m "message"</code>
-            <p class="git-role" data-command="commit" hidden></p>
-            <button class="show-role" data-command="commit">
-              Afficher le rôle
-            </button>
-          </li>
-
-          <li class="git-command">
-            <code>git log</code>
-            <p class="git-role" data-command="log" hidden></p>
-            <button class="show-role" data-command="log">
-              Afficher le rôle
-            </button>
+          <li>
+            <strong>TP pratique</strong><br />
+            Modifier un projet simple et enregistrer plusieurs versions avec
+            Git.
           </li>
         </ul>
+      </section>
+
+      <section>
+        <h2>Évaluation</h2>
+
+        <p>Ce laboratoire est une activité <strong>notée</strong>.</p>
+
+        <p>Votre évaluation sera basée sur :</p>
+
+        <ul>
+          <li>la qualité du fichier <code>recherche-git.md</code></li>
+          <li>la réalisation des manipulations demandées</li>
+          <li>le nombre de versions (commits) réalisées</li>
+          <li>la compréhension des commandes utilisées</li>
+        </ul>
+
+        <p>
+          Certaines questions demanderont d’expliquer vos observations après
+          l’exécution des commandes Git. Les réponses doivent être basées sur ce
+          que vous avez réellement testé.
+        </p>
+      </section>
+
+      <section>
+        <h2>Ordre recommandé de réalisation</h2>
+
+        <ol>
+          <li>Lire la page <strong>Introduction</strong></li>
+
+          <li>Compléter la page <strong>Recherche</strong></li>
+
+          <li>Réaliser la page <strong>TP pratique</strong></li>
+        </ol>
       </section>
     </main>
 
     <footer>
       <p>
-        Mini projet Git – 3 fichiers : <code>index.html</code>,
-        <code>css/style.css</code>, <code>js/main.js</code>.
+        Mounir Ben Hadj Khalifa - LABO Git – Mini-projet pédagogique basé sur
+        HTML / CSS / JavaScript
       </p>
     </footer>
 
-    <!-- Lien vers le JavaScript -->
     <script src="js/main.js"></script>
   </body>
 </html>

@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+
+    <title>Recherche – LABO Git AutoApprentissage</title>
+
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+
+  <body>
+    <header>
+      <h1>Recherche théorique sur Git</h1>
+
+      <p class="subtitle">
+        Installer Git, effectuer une recherche guidée et consigner les réponses
+        dans un fichier Markdown.
+      </p>
+
+      <nav class="main-nav">
+        <a href="../index.html">Accueil</a>
+        <a href="introduction.html">Introduction</a>
+        <a href="recherche.html" aria-current="page">Recherche</a>
+        <a href="tp-pratique.html">TP pratique</a>
+      </nav>
+    </header>
+
+    <main>
+      <section>
+        <h2>Travail demandé</h2>
+
+        <p>
+          Dans cette partie, vous devez effectuer une recherche personnelle sur
+          Git et consigner vos réponses dans le fichier
+          <code>recherche-git.md</code>.
+        </p>
+
+        <p>
+          Ce fichier doit être créé à la racine du dossier
+          <code>first-git-project</code>.
+        </p>
+      </section>
+
+      <section>
+        <h2>Captures d’écran obligatoires</h2>
+
+        <p>
+          Dans votre fichier <code>recherche-git.md</code>, vous devez insérer
+          des captures d’écran des étapes importantes réalisées durant
+          l’installation et la configuration de Git.
+        </p>
+
+        <p>
+          Ces captures d’écran permettent de démontrer que vous avez exécuté les
+          commandes demandées.
+        </p>
+
+        <p>Les captures suivantes doivent être incluses :</p>
+
+        <ul>
+          <li>le résultat de la commande <code>git --version</code></li>
+          <li>le résultat de la commande <code>git config --list</code></li>
+          <li>le résultat de la commande <code>git init</code></li>
+          <li>le résultat de la commande <code>git status</code></li>
+        </ul>
+
+        <div class="tip">
+          Conseil : assurez-vous que votre nom apparaît dans au moins une
+          capture d’écran afin d’identifier votre travail.
+        </div>
+      </section>
+
+      <section>
+        <h2>Installation de Git</h2>
+
+        <p>Téléchargez Git à partir de la page officielle :</p>
+
+        <div class="tip">
+          <a href="https://git-scm.com/download/win" target="_blank">
+            https://git-scm.com/download/win
+          </a>
+        </div>
+
+        <p>
+          Le téléchargement démarre automatiquement. Installez Git en conservant
+          les options par défaut proposées par l’installateur.
+        </p>
+
+        <p>Vous pouvez consulter la page suivante du cours :</p>
+
+        <div class="tip">
+          <a
+            href="https://jwilkie.github.io/assurance-qualite-logicielle/module-11/installation/"
+            target="_blank"
+          >
+            https://jwilkie.github.io/assurance-qualite-logicielle/module-11/installation/
+          </a>
+        </div>
+
+        <p>
+          Cette page présente les étapes à suivre pour installer Git
+          correctement sur votre ordinateur.
+        </p>
+
+        <div class="tip">
+          N’hésitez pas à faire des essais : les erreurs font partie du
+          processus d’apprentissage et peuvent être corrigées facilement.
+        </div>
+      </section>
+
+      <section>
+        <h2>Vérifier que Git est installé correctement</h2>
+
+        <p>Après l’installation, ouvrez une invite de commandes Windows :</p>
+
+        <ul>
+          <li>Appuyer sur <strong>Windows + R</strong></li>
+          <li>Écrire <code>cmd</code></li>
+          <li>Appuyer sur <strong>Entrée</strong></li>
+        </ul>
+
+        <p>Puis exécutez la commande suivante :</p>
+
+        <div class="step-commands">
+          <pre><code>git --version</code></pre>
+        </div>
+
+        <p>Notez dans votre fichier <code>recherche-git.md</code> :</p>
+
+        <ul>
+          <li>le résultat affiché</li>
+          <li>une courte explication du rôle de cette commande</li>
+          <li>une capture d’écran du résultat</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Configuration de votre identité Git</h2>
+
+        <p>
+          Git utilise votre nom et votre adresse courriel pour identifier
+          l’auteur des modifications enregistrées (commits).
+        </p>
+
+        <p>Dans l’invite de commandes, exécutez les commandes suivantes :</p>
+
+        <div class="step-commands">
+          <pre><code>git config --global user.name "Votre Nom"
+git config --global user.email "votre.email@exemple.com"</code></pre>
+        </div>
+
+        <p>Ensuite, vérifiez la configuration :</p>
+
+        <div class="step-commands">
+          <pre><code>git config --list</code></pre>
+        </div>
+
+        <p>Notez dans votre fichier <code>recherche-git.md</code> :</p>
+
+        <ul>
+          <li>le résultat obtenu</li>
+          <li>le rôle des commandes utilisées</li>
+          <li>une capture d’écran du résultat</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Validation du bon fonctionnement de Git</h2>
+
+        <p>Créez un dossier de test sur votre ordinateur puis exécutez :</p>
+
+        <div class="step-commands">
+          <pre><code>mkdir test-git
+cd test-git
+git init</code></pre>
+        </div>
+
+        <p>Puis :</p>
+
+        <div class="step-commands">
+          <pre><code>git status</code></pre>
+        </div>
+
+        <p>Notez dans votre fichier <code>recherche-git.md</code> :</p>
+
+        <ul>
+          <li>le résultat affiché</li>
+          <li>le rôle des commandes utilisées</li>
+          <li>une capture d’écran du résultat</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Comment insérer une capture d’écran dans Markdown</h2>
+
+        <p>
+          Enregistrez vos captures d’écran dans le dossier du laboratoire puis
+          insérez-les dans votre fichier <code>recherche-git.md</code> avec la
+          syntaxe suivante :
+        </p>
+
+        <div class="step-commands">
+          <pre><code>![Description de l’image](nom-image.png)</code></pre>
+        </div>
+
+        <p>Exemple :</p>
+
+        <div class="step-commands">
+          <pre><code>![Résultat git version](capture-git-version.png)</code></pre>
+        </div>
+
+        <div class="tip">
+          Les images doivent être enregistrées dans le même dossier que le
+          fichier
+          <code>recherche-git.md</code>.
+        </div>
+      </section>
+
+      <section>
+        <h2>Questions de recherche</h2>
+
+        <p>
+          Répondez aux questions suivantes dans votre fichier
+          <code>recherche-git.md</code>.
+        </p>
+
+        <ol>
+          <li>Qu’est-ce que Git ?</li>
+
+          <li>À quoi sert Git en développement logiciel ?</li>
+
+          <li>Quelle est la différence entre Git et GitHub ?</li>
+
+          <li>Comment vérifier que Git est bien installé ?</li>
+
+          <li>Que fait la commande <code>git init</code> ?</li>
+
+          <li>Que fait la commande <code>git status</code> ?</li>
+
+          <li>Que fait la commande <code>git add</code> ?</li>
+
+          <li>Que fait la commande <code>git commit</code> ?</li>
+
+          <li>Que fait la commande <code>git log</code> ?</li>
+
+          <li>
+            Trouvez d’autres commandes Git couramment utilisées par les
+            développeurs.
+          </li>
+
+          <li>
+            Ces commandes ne seront pas toutes utilisées dans ce laboratoire,
+            mais elles seront étudiées plus tard dans le cours.
+          </li>
+        </ol>
+      </section>
+
+      <section>
+        <h2>Consignes</h2>
+
+        <ul>
+          <li>Rédigez vos réponses avec vos propres mots.</li>
+          <li>Vous pouvez utiliser notre cours, Internet ou une IA.</li>
+          <li>Vous devez toutefois comprendre ce que vous écrivez.</li>
+          <li>
+            Les réponses doivent être claires, complètes et accompagnées de
+            captures d’écran démontrant les étapes réalisées.
+          </li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Étape suivante</h2>
+
+        <p>
+          Une fois votre fichier <code>recherche-git.md</code> complété, passez
+          à la page <strong>TP pratique</strong>.
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      <p>Mounir Ben Hadj Khalifa - LABO Git – Recherche théorique</p>
+    </footer>
+
+    <script src="../js/main.js"></script>
+  </body>
+</html>

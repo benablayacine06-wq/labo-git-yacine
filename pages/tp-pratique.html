@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+
+    <title>TP pratique – LABO Git AutoApprentissage</title>
+
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+
+  <body>
+    <header>
+      <h1>TP pratique : premières manipulations avec Git</h1>
+
+      <p class="subtitle">
+        Modifier un mini-projet, observer les changements et enregistrer
+        plusieurs versions avec Git.
+      </p>
+
+      <nav class="main-nav">
+        <a href="../index.html">Accueil</a>
+        <a href="introduction.html">Introduction</a>
+        <a href="recherche.html">Recherche</a>
+        <a href="tp-pratique.html" aria-current="page">TP pratique</a>
+      </nav>
+    </header>
+
+    <main>
+      <section>
+        <h2>Objectif du TP</h2>
+
+        <p>
+          Dans cette partie, vous allez utiliser Git sur le mini-projet
+          <code>first-git-project</code>.
+        </p>
+
+        <p>
+          Vous devrez effectuer plusieurs petites modifications dans les
+          fichiers du projet, puis enregistrer chaque étape à l’aide de Git.
+        </p>
+
+        <p>
+          Le but est de comprendre concrètement comment Git permet de suivre
+          l’évolution d’un projet.
+        </p>
+      </section>
+
+      <section>
+        <h2>Consignes générales</h2>
+
+        <ul>
+          <li>
+            Travaillez directement dans le dossier
+            <code>first-git-project</code>.
+          </li>
+          <li>Effectuez les étapes dans l’ordre demandé.</li>
+          <li>Après chaque modification, observez le résultat avec Git.</li>
+          <li>Faites des commits avec des messages simples et clairs.</li>
+          <li>
+            Prenez des captures d’écran de certaines étapes importantes et
+            ajoutez-les dans votre fichier <code>recherche-git.md</code>.
+          </li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Étape 1 – Ouvrir le dossier du projet</h2>
+
+        <p>
+          Ouvrez le terminal de VS Code ou une invite de commandes dans le
+          dossier <code>first-git-project</code>.
+        </p>
+
+        <p>Exécutez ensuite :</p>
+
+        <div class="step-commands">
+          <pre><code>git init</code></pre>
+        </div>
+
+        <p>Puis vérifiez l’état du projet avec :</p>
+
+        <div class="step-commands">
+          <pre><code>git status</code></pre>
+        </div>
+
+        <p class="step-note">Observez les fichiers détectés par Git.</p>
+      </section>
+
+      <section>
+        <h2>Étape 2 – Premier enregistrement du projet</h2>
+
+        <p>Ajoutez tous les fichiers du projet à la zone de préparation :</p>
+
+        <div class="step-commands">
+          <pre><code>git add .</code></pre>
+        </div>
+
+        <p>Vérifiez de nouveau l’état du projet :</p>
+
+        <div class="step-commands">
+          <pre><code>git status</code></pre>
+        </div>
+
+        <p>Créez ensuite un premier commit :</p>
+
+        <div class="step-commands">
+          <pre><code>git commit -m "Version initiale du projet"</code></pre>
+        </div>
+
+        <p class="step-note">
+          Après cette étape, votre projet doit contenir au moins un commit
+          visible avec la commande <code>git log</code>.
+        </p>
+      </section>
+
+      <section>
+        <h2>Étape 3 – Modifier le fichier HTML</h2>
+
+        <p>Ouvrez le fichier <code>index.html</code>.</p>
+
+        <p>
+          Complétez la section <strong>« Présentation de l’étudiant »</strong>
+          en remplaçant les valeurs suivantes :
+        </p>
+
+        <ul>
+          <li><code>NOM À REMPLACER</code> par votre nom</li>
+          <li><code>PRÉNOM À REMPLACER</code> par votre prénom</li>
+          <li><code>GROUPE À REMPLACER</code> par votre groupe</li>
+        </ul>
+
+        <p>Ensuite, enregistrez le fichier puis exécutez :</p>
+
+        <div class="step-commands">
+          <pre><code>git status</code></pre>
+        </div>
+
+        <p>Ajoutez la modification :</p>
+
+        <div class="step-commands">
+          <pre><code>git add .</code></pre>
+        </div>
+
+        <p>Puis créez un commit avec le message suivant :</p>
+
+        <div class="step-commands">
+          <pre><code>git commit -m "Ajout des informations personnelles dans index.html"</code></pre>
+        </div>
+      </section>
+
+      <section>
+        <h2>Étape 4 – Modifier le fichier CSS</h2>
+
+        <p>Ouvrez le fichier <code>css/style.css</code>.</p>
+
+        <p>
+          Dans la section <code>:root</code> du fichier
+          <code>css/style.css</code>, remplacez les lignes suivantes :
+        </p>
+
+        <div class="step-commands">
+          <pre><code>--bg-color: #111827;   →   --bg-color: #0f172a;
+--accent: #52265a;    →   --accent: #2563eb;
+color: var(--text-muted); → color: #93c5fd;</code></pre>
+        </div>
+
+        <p class="step-note">
+          Le premier changement modifie le fond du site, le deuxième modifie la
+          couleur principale des boutons, et le troisième change la couleur des
+          liens de navigation.
+        </p>
+
+        <p class="step-note">
+          Enregistrez le fichier et rechargez la page dans votre navigateur pour
+          vérifier que les changements sont bien visibles.
+        </p>
+
+        <p>Ensuite, exécutez :</p>
+
+        <div class="step-commands">
+          <pre><code>git status
+git add .
+git commit -m "Modification visuelle du style CSS"</code></pre>
+        </div>
+      </section>
+
+      <section>
+        <h2>Étape 5 – Consulter l’historique Git</h2>
+
+        <p>
+          Affichez l’historique des versions du projet avec la commande suivante
+          :
+        </p>
+
+        <div class="step-commands">
+          <pre><code>git log</code></pre>
+        </div>
+
+        <p>
+          Vous pouvez aussi afficher une version plus compacte de l’historique
+          avec :
+        </p>
+
+        <div class="step-commands">
+          <pre><code>git log --oneline</code></pre>
+        </div>
+
+        <p>
+          Cette commande affiche la liste des commits réalisés dans le projet.
+        </p>
+
+        <p>Chaque commit contient généralement les informations suivantes :</p>
+
+        <ul>
+          <li>un identifiant unique (hash)</li>
+          <li>le nom de l’auteur</li>
+          <li>la date du commit</li>
+          <li>le message du commit</li>
+        </ul>
+
+        <p>
+          Observez les différents commits que vous avez créés pendant le
+          laboratoire.
+        </p>
+
+        <p>Vérifiez que votre historique contient au minimum :</p>
+
+        <ul>
+          <li>le commit initial du projet</li>
+          <li>le commit contenant vos informations personnelles</li>
+          <li>le commit contenant la modification du fichier CSS</li>
+        </ul>
+
+        <p>
+          Ajoutez ensuite dans votre fichier <code>recherche-git.md</code> :
+        </p>
+
+        <ul>
+          <li>une capture d’écran du résultat de <code>git log</code></li>
+          <li>le nombre total de commits réalisés</li>
+          <li>le message du premier commit</li>
+          <li>le message du dernier commit</li>
+          <li>
+            une courte explication du rôle de la commande <code>git log</code>
+          </li>
+        </ul>
+
+        <div class="tip">
+          Si la liste est longue, utilisez les touches fléchées pour naviguer et
+          la touche <strong>q</strong> pour quitter l’affichage.
+        </div>
+
+        <div class="tip">
+          Petit rappel important 🙂 Si vous modifiez votre fichier
+          <code>recherche-git.md</code>, pensez à faire :
+
+          <pre><code>git add .
+git commit -m "Ajout des réponses dans recherche-git.md"</code></pre>
+
+          Sinon Git ne garde aucune trace de votre travail !
+        </div>
+      </section>
+
+      <section>
+  <h2>Travail attendu à la fin du TP</h2>
+
+  <p>À la fin de cette partie, vous devez avoir :</p>
+
+  <ul>
+    <li>initialisé un dépôt Git dans le projet</li>
+    <li>réalisé plusieurs petites modifications</li>
+    <li>créé plusieurs commits avec des messages clairs</li>
+    <li>au minimum 3 commits visibles avec <code>git log</code></li>
+    <li>consulté l’historique avec <code>git log</code></li>
+  </ul>
+
+  <p>
+    Une fois le travail terminé, compressez votre dossierde travail au format ZIP, puis déposez-le dans le
+    pigeonnier.
+  </p>
+    </main>
+
+    <footer>
+      <p>Mounir Ben Hadj Khalifa - LABO Git – TP pratique</p>
+    </footer>
+
+    <script src="../js/main.js"></script>
+  </body>
+</html>
