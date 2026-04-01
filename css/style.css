@@ -3,11 +3,11 @@
    ----------------------------- */
 
 :root {
-    --bg-color: #111827;
+    --bg-color: #0f172a;
     --card-bg: #1f2933;
-    --accent: #52265a;
+    --accent: #2563eb;
     --text-main: #f9fafb;
-    --text-muted: #9ca3af;
+    --text-muted: #93c5fd;
     --border-radius: 2px;
     --font-main: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
 }
